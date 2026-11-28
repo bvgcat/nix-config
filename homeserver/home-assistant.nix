@@ -13,13 +13,23 @@
     extraComponents = [
       # Components required to complete the onboarding
       "analytics"
-      "google_translate"
-      "met"
-      "radio_browser"
-      "shopping_list"
-      # Recommended for fast zlib compression
-      # https://www.home-assistant.io/integrations/isal
+      "bluetooth"
+      "bluetooth_adapters"
+      "bluetooth_le_tracker"
+      "immich"
       "isal"
+      "mobile_app"
+      "nextcloud"
+      "open_meteo"
+      "openhardwaremonitor"
+      "openweathermap"
+      "radio_browser"
+      "systemmonitor"
+      "thread"
+      "uptime"
+      "vodafone_station"
+      "weather"
+      "syncthing"
       "zha"
     ];
     config = {
