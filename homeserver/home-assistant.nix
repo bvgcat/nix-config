@@ -20,6 +20,7 @@
       # Recommended for fast zlib compression
       # https://www.home-assistant.io/integrations/isal
       "isal"
+      "zha"
     ];
     config = {
       http = {
