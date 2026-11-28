@@ -25,6 +25,7 @@
       "nextcloud"
       "open_meteo"
       "openhardwaremonitor"
+      "pi_hole"
       "radio_browser"
       "systemmonitor"
       "thread"
@@ -43,7 +44,7 @@
         ];
         use_x_forwarded_for = true;
       };
-
+      mobile_app = { };
       default_config = { };
     };
   };
