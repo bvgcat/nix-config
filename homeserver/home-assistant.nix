@@ -10,6 +10,8 @@
 {
   services.home-assistant = {
     enable = true;
+    openFirewall = true;
+    openFirewallForComponents = true;
     extraComponents = [
       # Components required to complete the onboarding
       "analytics"
@@ -22,7 +24,6 @@
       "nextcloud"
       "open_meteo"
       "openhardwaremonitor"
-      "openweathermap"
       "radio_browser"
       "systemmonitor"
       "thread"
