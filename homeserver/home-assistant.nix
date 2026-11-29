@@ -22,6 +22,7 @@
       "immich"
       "isal"
       "mobile_app"
+      "moon"
       "nextcloud"
       "open_meteo"
       "openhardwaremonitor"
