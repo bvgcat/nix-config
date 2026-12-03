@@ -6,7 +6,7 @@
     443
     config.services.immich.port
     8082
-    config.services.home-assistant.config.http.server_port
+    8123
     8384
     9000
   ];
