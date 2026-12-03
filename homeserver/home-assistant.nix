@@ -11,7 +11,6 @@
   networking.firewall.allowedTCPPorts = [ 8123 ];
   services.home-assistant = {
     enable = true;
-    openFirewall = true;
     openFirewallForComponents = true;
     extraComponents = [
       # Components required to complete the onboarding

@@ -41,8 +41,6 @@ in
 
       config = {
         dbtype = "pgsql";
-        adminuser = "admin";
-        adminpassFile = "/run/secrets/nc-adminpass";
       };
 
       settings = {
