@@ -21,8 +21,7 @@
   ];
 
   users.users.${user}.packages = with pkgs; [
-    #drawio
-    (wrapFirefox (firefox-unwrapped.override { pipewireSupport = true; }) { })
+    firefox
     qalculate-qt
     tidal-hifi
     vlc

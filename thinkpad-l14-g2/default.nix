@@ -23,7 +23,6 @@
     kdePackages.plasma-browser-integration
     kdePackages.partitionmanager
     kdePackages.qtwebengine
-    kdePackages.wacomtablet
 
     android-tools
     scrcpy
