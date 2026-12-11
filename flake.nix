@@ -29,7 +29,7 @@
       formatter = nixpkgs.nixfmt;
       # Use this for all other targets
       # nixos-anywhere --flake ./nix-config#homeserver --generate-hardware-config nixos-generate-config ./nix-config/homeserver/hardware-configuration.nix nixos@192.168.178.200
-      nixosConfigurations.homeserver = nixpkgs.lib.nixosSystem {
+      nixosConfigurations.homeserver = nixpkgs-unstable.lib.nixosSystem {
         system = "x86_64-linux";
         modules = [
           ({ ... }: {
@@ -44,6 +44,26 @@
           ./secrets/sops.nix
           ./modules
           ./modules/settings.nix
+        ];
+      };
+
+      nixosConfigurations.thinkpad-l14-g2 = nixpkgs-unstable.lib.nixosSystem {
+        system = "x86_64-linux";
+        modules = [
+          ({ ... }: {
+            _module.args = {
+              user = "h";
+              hostname = "thinkpad-l14-g2";
+            };
+          })
+          nixos-hardware.nixosModules.lenovo-thinkpad-l14-amd
+          sops-nix.nixosModules.sops
+          ./thinkpad-l14-g2
+          ./secrets/sops.nix
+          ./modules
+          ./modules/client.nix
+          ./modules/settings.nix
+          ./modules/common.nix
         ];
       };
 
@@ -65,26 +85,6 @@
           ./modules/common.nix
           ./modules/client.nix
           ./modules/settings.nix
-        ];
-      };
-
-      nixosConfigurations.thinkpad-l14-g2 = nixpkgs.lib.nixosSystem {
-        system = "x86_64-linux";
-        modules = [
-          ({ ... }: {
-            _module.args = {
-              user = "h";
-              hostname = "thinkpad-l14-g2";
-            };
-          })
-          nixos-hardware.nixosModules.lenovo-thinkpad-l14-amd
-          sops-nix.nixosModules.sops
-          ./thinkpad-l14-g2
-          ./secrets/sops.nix
-          ./modules
-          ./modules/client.nix
-          ./modules/settings.nix
-          ./modules/common.nix
         ];
       };
 
