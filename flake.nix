@@ -5,13 +5,10 @@
 
     nixpkgs-frozen.url = "github:NixOS/nixpkgs/ddb397fda8b255035d717e1d2b9170f57a8edfc7";
     nixos-hardware = {
-      url = "github:NixOS/nixos-hardware/ecdce73e8eb8066bb55aa8e85b6f1f55ef3aa79c";
+      url = "github:NixOS/nixos-hardware/a9cf7546a938c737b079e738de73934a13de9784";
       inputs.nixpkgs.follows = "nixpkgs-frozen";
     };
-    disko = {
-      url = "github:nix-community/disko";
-      inputs.nixpkgs.follows = "nixpkgs-frozen";
-    };
+    disko.url = "github:nix-community/disko";
     sops-nix.url = "github:Mic92/sops-nix";
   };
 
