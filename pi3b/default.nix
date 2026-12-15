@@ -18,17 +18,7 @@ in
   environment.systemPackages = with pkgs; [
     libraspberrypi
   ];
-  # in your rpi kernel config
-  boot.kernelPatches = [
-    {
-      name = "disable-btf";
-      patch = null;
-      structuredExtraConfig = with lib.kernel; {
-        DEBUG_INFO_BTF = no;
-        DEBUG_INFO_BTF_MODULES = no;
-      };
-    }
-  ];
+
   nixpkgs.config.allowUnfree = true;
   hardware.enableRedistributableFirmware = true;
   users.users = {
