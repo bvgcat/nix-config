@@ -3,9 +3,9 @@
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
     nixpkgs-unstable.url = "github:NixOS/nixpkgs/nixos-unstable";
 
-    nixpkgs-frozen.url = "github:NixOS/nixpkgs/ddb397fda8b255035d717e1d2b9170f57a8edfc7";
+    nixpkgs-frozen.url = "github:NixOS/nixpkgs/39b5f66b5e5b20ccd09f8bb68dfb44126068fe94";
     nixos-hardware = {
-      url = "github:NixOS/nixos-hardware/a9cf7546a938c737b079e738de73934a13de9784";
+      url = "github:NixOS/nixos-hardware/30df15cf202a5afb53eb10139ae6b8dc7ab2c920";
       inputs.nixpkgs.follows = "nixpkgs-frozen";
     };
     disko.url = "github:nix-community/disko";
