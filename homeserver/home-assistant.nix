@@ -43,6 +43,12 @@
           "::1"
           "127.0.0.1"
         ];
+        homeassistant = {
+          name = "Home";
+          latitude = 52.512184;
+          longitude = 13.302040;
+          unit_system = "metric";
+        };
         use_x_forwarded_for = true;
       };
       mobile_app = { };
