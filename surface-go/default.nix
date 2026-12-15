@@ -29,7 +29,7 @@
       name = "disable-rust";
       patch = null;
       structuredExtraConfig = with lib.kernel; {
-        RUST = no;
+        RUST = lib.mkForce no;
       };
     }
   ];
