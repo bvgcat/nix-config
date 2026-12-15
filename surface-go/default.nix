@@ -24,6 +24,15 @@
   users.users.${user}.packages = with pkgs; [
   ];
 
+  boot.kernelPackages = pkgs.linuxPackages_latest.extend (lp: {
+    kernel = lp.kernel.override {
+      structuredExtraConfig = with pkgs.lib.kernel; {
+        RUST = no;
+        # ...your existing custom config...
+      };
+    };
+  });
+
   hardware.bluetooth = {
     enable = true;
     powerOnBoot = true;
