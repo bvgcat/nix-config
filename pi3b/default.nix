@@ -23,10 +23,10 @@ in
     {
       name = "disable-btf";
       patch = null;
-      extraConfig = ''
-        # CONFIG_DEBUG_INFO_BTF is not set
-        # CONFIG_DEBUG_INFO_BTF_MODULES is not set
-      '';
+      structuredExtraConfig = with lib.kernel; {
+        DEBUG_INFO_BTF = no;
+        DEBUG_INFO_BTF_MODULES = no;
+      };
     }
   ];
   nixpkgs.config.allowUnfree = true;
