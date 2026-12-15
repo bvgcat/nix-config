@@ -19,7 +19,16 @@ in
     libraspberrypi
   ];
   # in your rpi kernel config
-  boot.kernelPackages = pkgs.linuxPackages_rpi3;
+  boot.kernelPatches = [
+    {
+      name = "disable-btf";
+      patch = null;
+      extraConfig = ''
+        # CONFIG_DEBUG_INFO_BTF is not set
+        # CONFIG_DEBUG_INFO_BTF_MODULES is not set
+      '';
+    }
+  ];
   nixpkgs.config.allowUnfree = true;
   hardware.enableRedistributableFirmware = true;
   users.users = {
