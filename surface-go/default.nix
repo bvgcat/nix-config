@@ -24,14 +24,15 @@
   users.users.${user}.packages = with pkgs; [
   ];
 
-  boot.kernelPackages = pkgs.linuxPackages_latest.extend (lp: {
-    kernel = lp.kernel.override {
-      structuredExtraConfig = with pkgs.lib.kernel; {
-        RUST = no;
-        # ...your existing custom config...
+  boot.kernelPatches = [
+    {
+      name = "disable-rust";
+      patch = null;
+      structuredExtraConfig = with lib.kernel; {
+        RUST = yes;
       };
-    };
-  });
+    }
+  ];
 
   hardware.bluetooth = {
     enable = true;
