@@ -96,7 +96,7 @@
             };
             nixpkgs.hostPlatform = "aarch64-linux";
           })
-          nixos-hardware.nixosModules.raspberry-pi-3
+          #nixos-hardware.nixosModules.raspberry-pi-3
           sops-nix.nixosModules.sops
           ./pi3b
           ./secrets/sops.nix
