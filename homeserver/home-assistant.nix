@@ -38,6 +38,9 @@
     configWritable = true;
     config = {
       homeassistant = {
+        name = "Home";
+        latitude = 52.512184;
+        longitude = 13.302040;
         unit_system = "metric";
       };
       http = {
